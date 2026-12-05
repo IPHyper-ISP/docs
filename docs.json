@@ -75,7 +75,8 @@
                 "pages": [
                   "faq/general-question",
                   "faq/standard-isp-faq",
-                  "faq/custom-isp-faq"
+                  "faq/custom-isp-faq",
+                  "faq/affiliate-program"
                 ]
               }
             ]
@@ -153,7 +154,8 @@
                 "pages": [
                   "zh/faq/general-question",
                   "zh/faq/standard-isp-faq",
-                  "zh/faq/custom-isp-faq"
+                  "zh/faq/custom-isp-faq",
+                  "zh/faq/affiliate-program"
                 ]
               }
             ]
