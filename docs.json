@@ -49,7 +49,8 @@
               {
                 "group": "Function",
                 "pages": [
-                  "Function/account-billing"
+                  "Function/account-billing",
+                  "Function/affiliate-program"
                 ]
               },
               {
@@ -119,7 +120,8 @@
               {
                 "group": "功能",
                 "pages": [
-                  "zh/Function/account-billing"
+                  "zh/Function/account-billing",
+                  "zh/Function/affiliate-program"
                 ]
               },
               {
